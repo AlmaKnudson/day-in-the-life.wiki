@@ -3,6 +3,10 @@ Welcome to the day-in-the-life wiki!
 # [user story title]
 [user story description]
 
+
+***
+
+
 You should be able to find everything you need below:
 ### [Project Board](https://github.com/AlmaKnudson/day-in-the-life/projects/1)
 All tickets associated to this project are maintained on the [Project Board](https://github.com/AlmaKnudson/day-in-the-life/projects/1). Please use this board diligently. 

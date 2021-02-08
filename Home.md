@@ -1,7 +1,7 @@
 Welcome to the day-in-the-life wiki! 
 
-# <user story title>
-<user story description>
+# [user story title]
+[user story description]
 
 You should be able to find everything you need below:
 ### [Project Board](https://github.com/AlmaKnudson/day-in-the-life/projects/1)

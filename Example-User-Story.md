@@ -1,5 +1,5 @@
 # Sample Header
 Story description... 
 
-Subtasks associated
+Associated subtasks
 * [First Task](https://github.com/AlmaKnudson/day-in-the-life/projects/1#card-54470695)

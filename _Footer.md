@@ -1,0 +1,1 @@
+This wiki is only intended to document Alma Knudson's, "Day in the Life" with Github on February 8th, 2021

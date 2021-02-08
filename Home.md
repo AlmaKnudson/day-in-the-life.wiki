@@ -1,7 +1,7 @@
 Welcome to the day-in-the-life wiki! 
 
-# [user story title](https://github.com/AlmaKnudson/day-in-the-life/wiki/Example-User-Story)
-[user story description](https://github.com/AlmaKnudson/day-in-the-life/wiki/Example-User-Story)
+# [user story title][link](https://github.com/AlmaKnudson/day-in-the-life/wiki/Example-User-Story)
+[user story description][link](https://github.com/AlmaKnudson/day-in-the-life/wiki/Example-User-Story)
 
 
 ***

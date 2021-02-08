@@ -1,6 +1,3 @@
-# [Project Board](https://github.com/AlmaKnudson/day-in-the-life/projects/1)
-All tickets associated to this project are maintained on the reference board. Please use this board diligently. 
-
 # Testing
 Generally speaking, we are following the [NestJS Testing](https://docs.nestjs.com/fundamentals/testing) guide. Our focus is primarily on unit testing and not e2e testing. However, if we need to put togehter some e2e tests, then NestJS provides us with a robust testing module to do so. 
 

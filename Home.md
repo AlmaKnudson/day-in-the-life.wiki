@@ -1,7 +1,10 @@
-Welcome to the day-in-the-life wiki!
+Welcome to the day-in-the-life wiki! You should be able to find everything you need below:
 
-# Framework [NestJS](https://nestjs.com/)
-This application is built using the [NestJS](https://nestjs.com/) framework on Typescript. My hope is to be able to organize all of the planning notes in this wiki to serve as our documentation for the day. 
+# [Project Board](https://github.com/AlmaKnudson/day-in-the-life/projects/1)
+All tickets associated to this project are maintained on the reference board. Please use this board diligently. 
 
 # [Knowledge Base](https://github.com/AlmaKnudson/day-in-the-life/wiki/Knowledge-Base)
 The [Knowledge Base](https://github.com/AlmaKnudson/day-in-the-life/wiki/Knowledge-Base) is intended to be used to share project specific information and provide best practices for our application. 
+
+
+
